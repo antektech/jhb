@@ -5,8 +5,8 @@ namespace customUart {
      */
     //% weight=100
     //% block="ustaw UART TX %tx RX %rx prędkość %baud"
-    //% tx.defl=SerialPin.P0 rx.defl=SerialPin.P1 baud.defl=BaudRate.BaudRate115200
-    export function initUart(tx: SerialPin, rx: SerialPin, baud: BaudRate): void {
+    //% baud.defl=BaudRate.BaudRate115200
+    export function initUart(tx: DigitalInOutPin, rx: DigitalInOutPin, baud: BaudRate): void {
         serial.redirect(tx, rx, baud)
     }
 
