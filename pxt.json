@@ -2,7 +2,8 @@
     "name": "jhb",
     "description": "",
     "dependencies": {
-        "device": "*"
+        "device": "*",
+        "jhb": "github:antektech/jhb#37a47df0725e8f9c8cb43ff66eddaa3d73d982db"
     },
     "files": [
         "main.blocks",
@@ -20,5 +21,5 @@
     "supportedTargets": [
         "arcade"
     ],
-    "preferredEditor": "blocksprj"
+    "preferredEditor": "tsprj"
 }
